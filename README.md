@@ -1,7 +1,7 @@
 ﻿# Meowlang
 A custom programming language based on Python. The idea of the language is to implement cat-like objects and sounds for a more fun programming experience.
 
-All code instructions are in the .pdf file (3rd page).
+All code instructions are in the .pdf file (2nd page) in Lithuanian.
 
 Made with two collaborators: Ieva Mažvilaitė and Gabrielė Puzaraitė.
 
